@@ -1,8 +1,12 @@
 {
   "files": [
     ".nojekyll",
-    "cpc_scram.ico",
-    "depth_lifter_learning_page_no_reports_link.html",
-    "index46cea28a-71a2-4776-829f-529b96a575f4.webp"
+    "cpc-scram.ico",
+    "favicon.ico",
+    "index.html",
+    "index.webp",
+    "index46cea28a-71a2-4776-829f-529b96a575f4.webp",
+    "logo.png",
+    "thumbs.db"
   ]
 }
